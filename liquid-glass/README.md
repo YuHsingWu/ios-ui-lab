@@ -15,7 +15,7 @@ Requires Xcode 26+ and an iOS 26 simulator or device.
 
 ## Examples
 
-1. Floating glass toolbar over a colorful background (`ContentView.swift`), with a material fallback below iOS 26 and for Reduce Transparency.
+1. Floating glass toolbar over a colorful background (`ContentView.swift`), with a material fallback below iOS 26 and for Reduce Transparency. Verified running on device: `.regular` glass is quite frosted/light over saturated colors, so white icons lose contrast — try dark icons or tint next.
 
 ## Notes
 
