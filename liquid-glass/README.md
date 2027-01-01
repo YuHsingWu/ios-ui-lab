@@ -19,6 +19,6 @@ Requires Xcode 26+ and an iOS 26 simulator or device.
 
 ## Notes
 
-- TODO: compare `.regular` / `.clear` / tint / `.interactive()`
+2. Variant comparison (`VariantsView.swift`): regular white/dark icons, clear, blue tint, interactive. TODO: screenshot and note which keeps icons readable.
 - TODO: `GlassEffectContainer` grouping and morphing with `glassEffectID`
 - TODO: gotchas (clipping, glass sampling glass, dark mode tint)

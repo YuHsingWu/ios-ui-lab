@@ -4,7 +4,16 @@ import SwiftUI
 struct LiquidGlassPlaygroundApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TabView {
+                ContentView()
+                    .tabItem {
+                        Label("Toolbar", systemImage: "capsule")
+                    }
+                VariantsView()
+                    .tabItem {
+                        Label("Variants", systemImage: "square.grid.2x2")
+                    }
+            }
         }
     }
 }
