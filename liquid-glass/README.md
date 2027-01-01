@@ -13,6 +13,14 @@ open LiquidGlassPlayground.xcodeproj
 
 Requires Xcode 26+ and an iOS 26 simulator or device.
 
+## Screenshots
+
+| Toolbar | Variants |
+| --- | --- |
+| <img src="screenshots/toolbar.png" width="260" alt="Floating glass toolbar over a colorful gradient"> | <img src="screenshots/variants.png" width="260" alt="Regular, clear, tinted and interactive glass variants compared"> |
+
+Morphing: [screen recording](screenshots/morph.mp4)
+
 ## Examples
 
 1. Floating glass toolbar over a colorful background (`ContentView.swift`), with a material fallback below iOS 26 and for Reduce Transparency. Verified running on device: `.regular` glass is quite frosted/light over saturated colors, so white icons lose contrast — try dark icons or tint next.
