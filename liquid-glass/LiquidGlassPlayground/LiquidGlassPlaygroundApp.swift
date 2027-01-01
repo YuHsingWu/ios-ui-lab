@@ -7,11 +7,15 @@ struct LiquidGlassPlaygroundApp: App {
             TabView {
                 ContentView()
                     .tabItem {
-                        Label("Toolbar", systemImage: "capsule")
+                        Label("Toolbar", systemImage: "photo")
                     }
                 VariantsView()
                     .tabItem {
                         Label("Variants", systemImage: "square.grid.2x2")
+                    }
+                MorphView()
+                    .tabItem {
+                        Label("Morph", systemImage: "plus.circle")
                     }
             }
         }

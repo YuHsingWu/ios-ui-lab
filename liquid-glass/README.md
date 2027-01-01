@@ -25,5 +25,5 @@ Requires Xcode 26+ and an iOS 26 simulator or device.
    - `regular.tint(.blue)`: tint is strong enough to look almost opaque/solid — reads as a filled button, glass feel mostly gone. Use low-opacity tint if the glass look matters.
    - `interactive`: identical to regular at rest; difference only shows while touching.
    - Bonus: the system tab bar adopts glass automatically; the `capsule` SF Symbol rendered as a near-black blob at tab size — pick tab icons carefully.
-- TODO: `GlassEffectContainer` grouping and morphing with `glassEffectID`
+3. Container + morphing (`MorphView.swift`): one glass circle expands into three inside a `GlassEffectContainer`, matched with `glassEffectID`. TODO: verify morph on device.
 - TODO: gotchas (clipping, glass sampling glass, dark mode tint)
