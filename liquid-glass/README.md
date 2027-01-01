@@ -19,6 +19,11 @@ Requires Xcode 26+ and an iOS 26 simulator or device.
 
 ## Notes
 
-2. Variant comparison (`VariantsView.swift`): regular white/dark icons, clear, blue tint, interactive. TODO: screenshot and note which keeps icons readable.
+2. Variant comparison (`VariantsView.swift`): regular white/dark icons, clear, blue tint, interactive. Verified on device:
+   - `regular` + dark icons: most readable. The frosted glass brightens saturated backgrounds, so white icons wash out.
+   - `clear`: most glass-like; refraction edge is sharp where shapes pass behind it. White icons survive better than on regular, but busy backgrounds will fight the content.
+   - `regular.tint(.blue)`: tint is strong enough to look almost opaque/solid — reads as a filled button, glass feel mostly gone. Use low-opacity tint if the glass look matters.
+   - `interactive`: identical to regular at rest; difference only shows while touching.
+   - Bonus: the system tab bar adopts glass automatically; the `capsule` SF Symbol rendered as a near-black blob at tab size — pick tab icons carefully.
 - TODO: `GlassEffectContainer` grouping and morphing with `glassEffectID`
 - TODO: gotchas (clipping, glass sampling glass, dark mode tint)
