@@ -4,7 +4,7 @@ SwiftUI / UIKit UI practice. One small, runnable example at a time, each with no
 
 ## Examples
 
-- `liquid-glass/` — iOS 26 Liquid Glass: floating toolbar, glass buttons, morphing shapes, with pre-iOS 26 fallbacks. *(in progress)*
+- `liquid-glass/` — iOS 26 Liquid Glass: floating toolbar, glass buttons, morphing shapes, with pre-iOS 26 fallbacks.
 
 <details>
 <summary>中文</summary>
